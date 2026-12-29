@@ -1,0 +1,28 @@
+# Argo CD Application. Not synced yet.
+# Apply with: make argocd-app
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: web
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Jhansi-112/k8s-microservices-eks.git
+    targetRevision: main
+    path: k8s/overlays/eks
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: dev
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+  # The HPA changes the replica count. Do not let Argo CD undo it.
+  ignoreDifferences:
+    - group: apps
+      kind: Deployment
+      jsonPointers:
+        - /spec/replicas

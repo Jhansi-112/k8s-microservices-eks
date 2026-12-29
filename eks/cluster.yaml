@@ -1,0 +1,20 @@
+# eksctl cluster config. Same values as the flags used in the project.
+# Dry run (no cost):  eksctl create cluster -f eks/cluster.yaml --dry-run
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: devops-eks
+  region: ap-south-1
+  version: "1.36"
+
+availabilityZones:
+  - ap-south-1a
+  - ap-south-1b
+
+managedNodeGroups:
+  - name: devops-eks-nodegroup
+    instanceType: t3.small
+    minSize: 1
+    maxSize: 2
+    desiredCapacity: 2
