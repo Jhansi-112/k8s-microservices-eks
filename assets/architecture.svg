@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 860" width="1320" height="860" role="img" aria-label="Architecture of the EKS project">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#1b1048"><animate attributeName="stop-color" values="#1b1048;#0e3b86;#1b1048" dur="14s" repeatCount="indefinite"/></stop>
+<stop offset="55%" stop-color="#0e3b86"><animate attributeName="stop-color" values="#0e3b86;#075e6b;#0e3b86" dur="14s" repeatCount="indefinite"/></stop>
+<stop offset="100%" stop-color="#075e6b"><animate attributeName="stop-color" values="#075e6b;#1b1048;#075e6b" dur="14s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff" fill-opacity="0.85"/></marker>
+</defs>
+<rect width="1320" height="860" rx="22" fill="url(#bg)"/>
+<circle cx="693" cy="194" r="39" fill="#ff6ec7" fill-opacity="0.10"><animate attributeName="cy" values="194;169;194" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="128" cy="114" r="20" fill="#7cf3ff" fill-opacity="0.10"><animate attributeName="cy" values="114;89;114" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="148" cy="559" r="27" fill="#ffd86b" fill-opacity="0.10"><animate attributeName="cy" values="559;534;559" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="206" cy="484" r="40" fill="#9d7bff" fill-opacity="0.10"><animate attributeName="cy" values="484;459;484" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="522" cy="132" r="41" fill="#6bffb0" fill-opacity="0.10"><animate attributeName="cy" values="132;107;132" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="283" cy="268" r="17" fill="#ff6ec7" fill-opacity="0.10"><animate attributeName="cy" values="268;243;268" dur="11s" repeatCount="indefinite"/></circle>
+<circle cx="842" cy="90" r="28" fill="#7cf3ff" fill-opacity="0.10"><animate attributeName="cy" values="90;65;90" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="1170" cy="176" r="32" fill="#ffd86b" fill-opacity="0.10"><animate attributeName="cy" values="176;151;176" dur="10s" repeatCount="indefinite"/></circle>
+<circle cx="325" cy="593" r="21" fill="#9d7bff" fill-opacity="0.10"><animate attributeName="cy" values="593;568;593" dur="11s" repeatCount="indefinite"/></circle>
+<circle cx="661" cy="613" r="25" fill="#6bffb0" fill-opacity="0.10"><animate attributeName="cy" values="613;588;613" dur="7s" repeatCount="indefinite"/></circle>
+<text x="660.0" y="48" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#fff" fill-opacity="1">Architecture · Kubernetes microservice on Amazon EKS</text>
+<text x="660.0" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#fff" fill-opacity="0.85">Everything below was built with eksctl and CloudFormation, and managed with kubectl and Argo CD</text>
+<rect x="20" y="150" width="230" height="330" rx="16" fill="#0b1020" fill-opacity="0.55" stroke="#7cf3ff" stroke-width="2.5"/>
+<text x="135" y="180" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#fff" fill-opacity="1">Your laptop</text>
+<text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#fff" fill-opacity="0.8">Windows · WSL2 Ubuntu</text>
+<rect x="55" y="222" width="140" height="34" rx="17.0" fill="#7cf3ff" fill-opacity="1" stroke="#7cf3ff" stroke-width="0"/><text x="125.0" y="243.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0b1020" fill-opacity="1">VS Code</text>
+<rect x="55" y="272" width="140" height="34" rx="17.0" fill="#ffd86b" fill-opacity="1" stroke="#ffd86b" stroke-width="0"/><text x="125.0" y="293.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0b1020" fill-opacity="1">git</text>
+<rect x="55" y="322" width="140" height="34" rx="17.0" fill="#ff9ecb" fill-opacity="1" stroke="#ff9ecb" stroke-width="0"/><text x="125.0" y="343.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0b1020" fill-opacity="1">aws cli</text>
+<rect x="55" y="372" width="140" height="34" rx="17.0" fill="#b69cff" fill-opacity="1" stroke="#b69cff" stroke-width="0"/><text x="125.0" y="393.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0b1020" fill-opacity="1">eksctl</text>
+<rect x="55" y="422" width="140" height="34" rx="17.0" fill="#6bffb0" fill-opacity="1" stroke="#6bffb0" stroke-width="0"/><text x="125.0" y="443.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0b1020" fill-opacity="1">kubectl</text>
+<rect x="1085" y="250" width="215" height="100" rx="14" fill="#0b1020" fill-opacity="0.55" stroke="#ffd86b" stroke-width="2.5"/>
+<text x="1192" y="285" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" fill-opacity="1">Internet</text>
+<text x="1192" y="308" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" fill-opacity="0.85">your browser</text>
+<text x="1192" y="330" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffd86b" fill-opacity="1">Welcome to nginx!</text>
+<rect x="1085" y="470" width="215" height="120" rx="14" fill="#0b1020" fill-opacity="0.55" stroke="#ff9ecb" stroke-width="2.5"/>
+<text x="1192" y="502" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff" fill-opacity="1">GitHub repo</text>
+<text x="1192" y="524" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.85">k8s-microservices-eks</text>
+<text x="1192" y="546" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.85">manifests + notes</text>
+<text x="1192" y="570" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ff9ecb" fill-opacity="1">(source of truth)</text>
+<rect x="290" y="140" width="770" height="670" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ff9900" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="310" y="164" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffb84d" fill-opacity="1">AWS Cloud · ap-south-1 (Mumbai)</text>
+<rect x="300" y="175" width="420" height="90" rx="14" fill="#2a1466" fill-opacity="0.7" stroke="#b69cff" stroke-width="2.5"/>
+<text x="318" y="198" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#fff" fill-opacity="1">EKS control plane · managed by AWS</text>
+<rect x="312" y="212" width="96" height="30" rx="15.0" fill="#b69cff" fill-opacity="1" stroke="#b69cff" stroke-width="0"/><text x="360.0" y="231.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020" fill-opacity="1">API server</text>
+<rect x="413" y="212" width="96" height="30" rx="15.0" fill="#b69cff" fill-opacity="1" stroke="#b69cff" stroke-width="0"/><text x="461.0" y="231.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020" fill-opacity="1">etcd</text>
+<rect x="514" y="212" width="96" height="30" rx="15.0" fill="#b69cff" fill-opacity="1" stroke="#b69cff" stroke-width="0"/><text x="562.0" y="231.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020" fill-opacity="1">Scheduler</text>
+<rect x="615" y="212" width="96" height="30" rx="15.0" fill="#b69cff" fill-opacity="1" stroke="#b69cff" stroke-width="0"/><text x="663.0" y="231.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020" fill-opacity="1">Controller mgr</text>
+<text x="318" y="258" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#fff" fill-opacity="0.8">Kubernetes 1.36 · Active</text>
+<rect x="740" y="175" width="300" height="90" rx="14" fill="#4a2200" fill-opacity="0.7" stroke="#ff9900" stroke-width="2.5"/>
+<text x="758" y="198" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#fff" fill-opacity="1">CloudFormation (built by eksctl)</text>
+<text x="758" y="222" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#fff" fill-opacity="0.9">stack: eksctl-devops-eks-cluster</text>
+<text x="758" y="242" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#fff" fill-opacity="0.9">stack: eksctl-devops-eks-nodegroup-…</text>
+<rect x="300" y="285" width="750" height="500" rx="14" fill="#00323a" fill-opacity="0.5" stroke="#6bffb0" stroke-width="2.5"/>
+<text x="318" y="308" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#6bffb0" fill-opacity="1">VPC 192.168.0.0/16</text>
+<rect x="485" y="292" width="180" height="28" rx="14.0" fill="#ffd86b" fill-opacity="1" stroke="#ffd86b" stroke-width="0"/><text x="575.0" y="310.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b1020" fill-opacity="1">Load balancer (Phase B)</text>
+<rect x="935" y="292" width="100" height="28" rx="14.0" fill="#7cf3ff" fill-opacity="1" stroke="#7cf3ff" stroke-width="0"/><text x="985.0" y="310.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b1020" fill-opacity="1">Internet gateway</text>
+<rect x="315" y="335" width="350" height="340" rx="12" fill="#0b1020" fill-opacity="0.35" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="327" y="356" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" fill-opacity="0.9">ap-south-1a</text>
+<rect x="325" y="366" width="330" height="215" rx="10" fill="#073a2a" fill-opacity="0.55" stroke="#6bffb0" stroke-width="1.8"/>
+<text x="335" y="385" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6bffb0" fill-opacity="1">public subnet</text>
+<rect x="325" y="596" width="330" height="60" rx="10" fill="#1a1a2e" fill-opacity="0.5" stroke="#8a8aa8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="335" y="616" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b8b8d0" fill-opacity="1">private subnet</text>
+<text x="335" y="638" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#b8b8d0" fill-opacity="1">route to NAT gateway</text>
+<rect x="335" y="394" width="310" height="175" rx="10" fill="#0a2f66" fill-opacity="0.75" stroke="#7cf3ff" stroke-width="2"/>
+<text x="347" y="414" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="1">Worker node · EC2 t3.small</text>
+<rect x="347" y="430" width="86" height="28" rx="14.0" fill="#6bffb0" fill-opacity="1" stroke="#6bffb0" stroke-width="0"/><text x="390.0" y="448.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1020" fill-opacity="1">nginx</text>
+<rect x="442" y="430" width="86" height="28" rx="14.0" fill="#ffb26b" fill-opacity="1" stroke="#ffb26b" stroke-width="0"/><text x="485.0" y="448.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1020" fill-opacity="1">argocd</text>
+<rect x="537" y="430" width="86" height="28" rx="14.0" fill="#7cf3ff" fill-opacity="1" stroke="#7cf3ff" stroke-width="0"/><text x="580.0" y="448.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1020" fill-opacity="1">coredns</text>
+<rect x="347" y="470" width="134" height="26" rx="13.0" fill="#ffd86b" fill-opacity="1" stroke="#ffd86b" stroke-width="0"/><text x="414.0" y="487.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0b1020" fill-opacity="1">kubelet · kube-proxy</text>
+<rect x="491" y="470" width="130" height="26" rx="13.0" fill="#ff9ecb" fill-opacity="1" stroke="#ff9ecb" stroke-width="0"/><text x="556.0" y="487.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b1020" fill-opacity="1">aws-node (CNI)</text>
+<text x="347" y="520" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#fff" fill-opacity="0.85">public IP · 1 node per zone</text>
+<text x="347" y="540" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#fff" fill-opacity="0.85">1 nginx pod of namespace dev per node</text>
+<rect x="685" y="335" width="350" height="340" rx="12" fill="#0b1020" fill-opacity="0.35" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="697" y="356" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" fill-opacity="0.9">ap-south-1b</text>
+<rect x="695" y="366" width="330" height="215" rx="10" fill="#073a2a" fill-opacity="0.55" stroke="#6bffb0" stroke-width="1.8"/>
+<text x="705" y="385" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6bffb0" fill-opacity="1">public subnet</text>
+<rect x="695" y="596" width="330" height="60" rx="10" fill="#1a1a2e" fill-opacity="0.5" stroke="#8a8aa8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="705" y="616" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b8b8d0" fill-opacity="1">private subnet</text>
+<text x="705" y="638" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#b8b8d0" fill-opacity="1">route to NAT gateway</text>
+<rect x="705" y="394" width="310" height="175" rx="10" fill="#0a2f66" fill-opacity="0.75" stroke="#7cf3ff" stroke-width="2"/>
+<text x="717" y="414" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="1">Worker node · EC2 t3.small</text>
+<rect x="717" y="430" width="86" height="28" rx="14.0" fill="#6bffb0" fill-opacity="1" stroke="#6bffb0" stroke-width="0"/><text x="760.0" y="448.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1020" fill-opacity="1">nginx</text>
+<rect x="812" y="430" width="86" height="28" rx="14.0" fill="#ffb26b" fill-opacity="1" stroke="#ffb26b" stroke-width="0"/><text x="855.0" y="448.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1020" fill-opacity="1">argocd</text>
+<rect x="907" y="430" width="86" height="28" rx="14.0" fill="#7cf3ff" fill-opacity="1" stroke="#7cf3ff" stroke-width="0"/><text x="950.0" y="448.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1020" fill-opacity="1">coredns</text>
+<rect x="717" y="470" width="134" height="26" rx="13.0" fill="#ffd86b" fill-opacity="1" stroke="#ffd86b" stroke-width="0"/><text x="784.0" y="487.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0b1020" fill-opacity="1">kubelet · kube-proxy</text>
+<rect x="861" y="470" width="130" height="26" rx="13.0" fill="#ff9ecb" fill-opacity="1" stroke="#ff9ecb" stroke-width="0"/><text x="926.0" y="487.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b1020" fill-opacity="1">aws-node (CNI)</text>
+<text x="717" y="520" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#fff" fill-opacity="0.85">public IP · 1 node per zone</text>
+<text x="717" y="540" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#fff" fill-opacity="0.85">1 nginx pod of namespace dev per node</text>
+<rect x="555" y="368" width="100" height="22" rx="11.0" fill="#ffd86b" fill-opacity="1" stroke="#ffd86b" stroke-width="0"/><text x="605.0" y="383.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0b1020" fill-opacity="1">NAT gateway</text>
+<rect x="315" y="690" width="720" height="56" rx="12" fill="#3b0f66" fill-opacity="0.65" stroke="#ff9ecb" stroke-width="2.2"/>
+<text x="675" y="714" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" fill-opacity="1">Managed node group · devops-eks-nodegroup</text>
+<text x="675" y="734" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#fff" fill-opacity="0.9">EC2 Auto Scaling Group · 2 nodes (min 1, max 2)</text>
+<text x="318" y="775" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#fff" fill-opacity="0.85">Security groups + IAM roles also built by eksctl</text>
+<path d="M250,342 H268 V118 H890 V170" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M250,392 H284 V220 H298" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M890,265 V284" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M1085,306 H1050 H1035" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M935,306 H670" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M575,320 V350 H440 V394" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M1085,530 H1017" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M500,265 V394" fill="none" stroke="#b69cff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M660,265 V285 H870 V394" fill="none" stroke="#b69cff" stroke-opacity="0.7" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/></path>
+<text x="262" y="112" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b69cff" fill-opacity="1">eksctl create cluster / nodegroup</text>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0;0.03;0.57;0.6;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M250,342 H268 V118 H890 V170" keyPoints="0;0;1;1" keyTimes="0;0.0;0.6;1" calcMode="linear"/>
+<rect x="-30.6" y="-11" width="61.2" height="22" rx="11" fill="#b69cff" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">eksctl</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6;0.63;0.77;0.8;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M890,265 V284" keyPoints="0;0;1;1" keyTimes="0;0.6;0.8;1" calcMode="linear"/>
+<rect x="-34.2" y="-11" width="68.4" height="22" rx="11" fill="#ff9900" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">creates</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1;0.13;0.52;0.55;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M250,392 H284 V220 H298" keyPoints="0;0;1;1" keyTimes="0;0.1;0.55;1" calcMode="linear"/>
+<rect x="-34.2" y="-11" width="68.4" height="22" rx="11" fill="#6bffb0" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">kubectl</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0;0.03;0.47;0.5;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M1085,306 H670" keyPoints="0;0;1;1" keyTimes="0;0.0;0.5;1" calcMode="linear"/>
+<rect x="-23.4" y="-11" width="46.8" height="22" rx="11" fill="#ffd86b" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">user</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3;0.32999999999999996;0.6699999999999999;0.7;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M500,265 V394" keyPoints="0;0;1;1" keyTimes="0;0.3;0.7;1" calcMode="linear"/>
+<rect x="-34.2" y="-11" width="68.4" height="22" rx="11" fill="#b69cff" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">kubelet</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.43000000000000005;0.87;0.9;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M660,265 V285 H870 V394" keyPoints="0;0;1;1" keyTimes="0;0.4;0.9;1" calcMode="linear"/>
+<rect x="-34.2" y="-11" width="68.4" height="22" rx="11" fill="#b69cff" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">kubelet</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.87;0.9;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M1085,530 H1017" keyPoints="0;0;1;1" keyTimes="0;0.5;0.9;1" calcMode="linear"/>
+<rect x="-19.8" y="-11" width="39.6" height="22" rx="11" fill="#ff9ecb" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">git</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.9199999999999999;0.95;1" dur="6s" repeatCount="indefinite"/>
+<animateMotion dur="6s" repeatCount="indefinite" path="M575,320 V350 H440 V394" keyPoints="0;0;1;1" keyTimes="0;0.5;0.95;1" calcMode="linear"/>
+<rect x="-23.4" y="-11" width="46.8" height="22" rx="11" fill="#ffd86b" filter="url(#glow)"/>
+<text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0b1020">HTTP</text>
+</g>
+<text x="660.0" y="840" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.85">Moving tags show who talks to whom: eksctl builds, kubectl asks, kubelet reports, git feeds Argo CD, users reach nginx through the load balancer</text>
+</svg>
