@@ -1,0 +1,29 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  manifests-and-scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install kubeconform
+        run: |
+          curl -sSL https://github.com/yannh/kubeconform/releases/latest/download/kubeconform-linux-amd64.tar.gz | tar xz kubeconform
+          sudo mv kubeconform /usr/local/bin/
+
+      - name: Build and validate the base
+        run: kubectl kustomize k8s/base | kubeconform -strict -summary -ignore-missing-schemas
+
+      - name: Build and validate the EKS overlay
+        run: kubectl kustomize k8s/overlays/eks | kubeconform -strict -summary -ignore-missing-schemas
+
+      - name: Shell syntax
+        run: for f in scripts/*.sh; do bash -n "$f"; done
+
+      - name: Shellcheck
+        run: shellcheck scripts/*.sh
