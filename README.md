@@ -25,7 +25,6 @@
 9. [Cleanup](#9-cleanup)
 10. [Security and cost](#10-security-and-cost)
 11. [Key learnings](#11-key-learnings)
-12. [Next steps](#12-next-steps)
 
 ---
 
@@ -1359,16 +1358,6 @@ Then check the console for leftovers: EKS, CloudFormation, EC2, Auto Scaling, lo
 - HPA scales pods and needs metrics-server. A node group scale changes the number of nodes.
 - The CLI login and the console login need separate access.
 - Always delete paid resources and check for leftovers.
-
----
-
-## 12. Next steps
-
-- Rolling update and rollback, blue-green deployment
-- Write the Deployment and Service files from memory
-- Deploy an app through Argo CD from this repo
-- Create the same EKS cluster with Terraform (new repo), then modules
-- Add a CI/CD pipeline
 
 ---
 
